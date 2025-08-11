@@ -1,0 +1,24 @@
+{
+  "name": "projectopswat_4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --inspect server.js",
+    "debug": "node --inspect-brk server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlexTGoCreative/ProjectOPSwat_4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AlexTGoCreative/ProjectOPSwat_4/issues"
+  },
+  "homepage": "https://github.com/AlexTGoCreative/ProjectOPSwat_4#readme"
+}
