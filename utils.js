@@ -54,6 +54,7 @@ function scheduleTaskAutoComplete(task) {
         const timeout = setTimeout(() => {
             try {
                 task.done = true;
+                task.delays = 0;
                 scheduledTimeouts.delete(task.id); // Clean up the timeout reference
                 saveTasks(tasks);
                 logMessage(`Task auto-completed: id=${task.id}, title="${task.title}"`);
@@ -77,7 +78,6 @@ function updateTaskDelay(task) {
             const remaining = task.delays - elapsed;
             if (remaining <= 0) {
                 task.delays = 0;
-                task.done = true;
                 saveTasks(tasks);
             } else {
                 task.delays = remaining;

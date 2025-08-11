@@ -1,0 +1,3 @@
+[2025-08-11T12:56:50.189Z] Task created: id=1, title="Aex", delays=10s
+[2025-08-11T12:56:50.190Z] Task scheduled for auto-completion: id=1, title="Aex", delays=10s
+[2025-08-11T12:57:00.200Z] Task auto-completed: id=1, title="Aex"
